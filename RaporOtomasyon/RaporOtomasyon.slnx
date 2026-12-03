@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RaporOtomasyon.Core/RaporOtomasyon.Core.csproj" />
+  <Project Path="RaporOtomasyon.WinForms/RaporOtomasyon.WinForms.csproj" />
+</Solution>
